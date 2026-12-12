@@ -1,0 +1,19 @@
+{
+  "name": "sac-learn-machines",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "predev": "npm install --no-audit --no-fund --loglevel=error",
+    "dev": "vite",
+    "start": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  },
+  "dependencies": {
+    "lenis": "^1.3.4"
+  }
+}
